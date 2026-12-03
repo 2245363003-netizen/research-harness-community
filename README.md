@@ -21,6 +21,6 @@ The structural gate checks the completeness and consistency of human attestation
 
 The Crossref, OpenAlex and Semantic Scholar clients receive bounded public queries with explicit consent. DOI lookup sends a public DOI to Crossref, and citation and reference lookup sends a public DOI or paper ID to Semantic Scholar. Zotero can read one specified local collection or use manual preflight. The Markdown exporter creates a versioned Obsidian-compatible folder with internal links. Agents are optional. See the [security and privacy disclosure](SECURITY.md).
 
-The upstream MIT notice is preserved in [LICENSE](LICENSE). MIT is proposed for new Community material, subject to maintainer review. See [NOTICE](NOTICE.md).
+The upstream MIT notice is preserved in [LICENSE](LICENSE). New Community material within the contributors' licensing rights is licensed under MIT. See [NOTICE](NOTICE.md).
 
-GitHub `v1.2.0-rc.1` is a Community prerelease draft. The [release checklist](docs/release.md) records local evidence and pending gates for hosted CI, maintainer licensing approval, private vulnerability reporting, live providers, isolated Zotero access and Obsidian GUI rendering. See the [contribution guide](CONTRIBUTING.md) and [agent handoff](docs/agent-protocols.md).
+GitHub `v1.2.0-rc.1` is a Community prerelease draft. The [release checklist](docs/release.md) records the prior successful hosted CI run, maintainer MIT approval and remaining release gates: current-revision CI, private vulnerability reporting, live providers, isolated Zotero access and Obsidian GUI rendering. See the [contribution guide](CONTRIBUTING.md) and [agent handoff](docs/agent-protocols.md).

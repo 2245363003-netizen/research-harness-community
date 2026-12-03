@@ -21,6 +21,6 @@ python -X utf8 -B harness.py demo
 
 Crossref、OpenAlex 和 Semantic Scholar 只在明确同意后接收公开检索词。DOI 查询会把公开 DOI 发给 Crossref，引文和参考文献查询会把公开 DOI 或论文 ID 发给 Semantic Scholar。详见[安全与隐私披露](SECURITY.md)。Zotero 可限定集合和检索词进行本机只读查询，也可以人工核对。Markdown 导出在课题下创建独立的 Obsidian 兼容目录，无需安装客户端。课题文件由 Git 忽略。
 
-既有上游 MIT 版权和许可声明保留在 [LICENSE](LICENSE) 中。社区版新增内容拟采用 MIT，待维护者批准。来源见 [NOTICE](NOTICE.md)。
+既有上游 MIT 版权和许可声明保留在 [LICENSE](LICENSE) 中。社区版新增内容在贡献者有权授权的范围内采用 MIT 许可证。来源见 [NOTICE](NOTICE.md)。
 
-GitHub `v1.2.0-rc.1` 是社区版预发布草稿。[发布检查清单](docs/release.md)记录了本地证据和待完成的 GitHub CI、维护者许可审批、私密漏洞报告配置、实时服务商验证、隔离 Zotero 集合读取和 Obsidian 界面渲染。另见[贡献指南](CONTRIBUTING.md)和[协作交接协议](docs/agent-protocols.md)。
+GitHub `v1.2.0-rc.1` 是社区版预发布草稿。[发布检查清单](docs/release.md)记录了上一版 GitHub CI 全部通过及维护者 MIT 授权；当前修订仍需重新验证 CI、私密漏洞报告配置、实时服务商、隔离 Zotero 集合读取和 Obsidian 界面渲染。另见[贡献指南](CONTRIBUTING.md)和[协作交接协议](docs/agent-protocols.md)。

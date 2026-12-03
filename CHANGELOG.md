@@ -11,9 +11,9 @@ This release candidate is for evaluating the offline Community workflow with syn
 - Add bounded manual Zotero page offsets, a portable zipapp exercise, and role and receipt templates.
 - Require direct question children, deduplicate DOI-less selections across providers, and validate candidate batches before copying only bibliographic metadata into selected records.
 
-Local Windows tests and synthetic packaging checks are documented in the [release checklist](docs/release.md). The configured GitHub Actions matrix still needs hosted results. Live provider behavior, isolated Zotero reads and Obsidian GUI rendering remain pending. The structural gate checks review records. Scientific interpretation and coverage require human review.
+Local Windows tests and synthetic packaging checks are documented in the [release checklist](docs/release.md). The previous revision fd7d255 passed all 12 hosted GitHub Actions jobs (run 47038964888); this licensing/documentation revision requires its own CI result. Live provider behavior, isolated Zotero reads and Obsidian GUI rendering remain pending. The structural gate checks review records. Scientific interpretation and coverage require human review.
 
-Upstream attribution is retained. MIT for newly authored Community material is provisional, pending maintainer approval. Public release also requires maintainer verification of GitHub private vulnerability reporting. See the [deployment checklist](docs/release.md#pending-release-gates--待完成的发布门禁).
+Upstream attribution is retained. MIT for newly authored Community material within the contributors' licensing rights was approved by the maintainer on 2026-12-03. Public release also requires maintainer verification of GitHub private vulnerability reporting. See the [deployment checklist](docs/release.md#pending-release-gates--待完成的发布门禁).
 
 ## 1.1.0 — Community release candidate
 
