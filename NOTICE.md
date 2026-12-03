@@ -1,0 +1,2 @@
+# Attribution and release scope
+Research Harness builds on research workflow concepts from JY-LYF/zotero-agent-lit-review (MIT, commit 40dbd08fa1ad7ab7659d9f1d457e0488eae0fe8a). Original copyright notice is retained in LICENSE. This curated distribution uses the independently implemented CLI and newly authored public documentation and skills. No upstream installer, third-party executable, private user data or agent logs are distributed. New material is intended for MIT licensing subject to maintainer review before publication.

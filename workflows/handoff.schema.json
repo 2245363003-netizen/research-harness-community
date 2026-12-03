@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research Harness agent handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "topic",
+    "scope",
+    "status",
+    "evidence",
+    "pending"
+  ],
+  "properties": {
+    "topic": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "in_progress",
+        "blocked",
+        "ready_for_human_review"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "location",
+          "observation"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "candidate",
+              "human_selection",
+              "identity",
+              "source_evidence",
+              "counter_evidence",
+              "gap",
+              "reproduction",
+              "test"
+            ]
+          },
+          "location": {
+            "type": "string",
+            "description": "Topic-relative file path with optional fragment. Resolve and check the actual target separately.",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*(/[A-Za-z0-9][A-Za-z0-9_.-]*)*(#[A-Za-z0-9_.-]+)?$"
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "pending": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

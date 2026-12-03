@@ -1,0 +1,30 @@
+{
+  "task_handoff": {
+    "objective": "",
+    "allowed_paths": [],
+    "excluded_paths": [],
+    "inputs": [],
+    "acceptance_commands": [],
+    "stop_conditions": []
+  },
+  "status_receipt": {
+    "status": "PENDING",
+    "allowed_statuses": ["PASS", "FAIL", "BLOCKED", "PENDING"],
+    "changed_paths": [],
+    "open_issues": []
+  },
+  "evidence_receipt": {
+    "mode": "synthetic",
+    "allowed_modes": ["synthetic", "mock", "live"],
+    "argv": [],
+    "interpreter_absolute_path": "",
+    "exit_code": null,
+    "excerpt": "",
+    "evidence_paths": []
+  },
+  "reviewer_receipt": {
+    "status": "PENDING",
+    "evidence_paths": [],
+    "unresolved": []
+  }
+}
