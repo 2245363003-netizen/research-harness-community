@@ -16,6 +16,4 @@ The Obsidian-compatible export writes Markdown to a new versioned folder under t
 
 ## Reporting security issues
 
-To disclose a vulnerability privately, open the Community repository’s **Advisories** page and select **Report a vulnerability** when the button is available. Keep vulnerability details, credentials and private research out of public issues.
-
-> Prerelease draft status. Private reporting setup is pending. The reporting channel must be configured before public release. [Deployment checklist](docs/release.md#pending-release-gates--待完成的发布门禁)
+To disclose a vulnerability privately, open the Community repository’s [Advisories page](https://github.com/2245363003-netizen/research-harness-community/security/advisories) and select **Report a vulnerability**. Keep vulnerability details, credentials and private research out of public issues. If the private reporting option is unavailable, do not disclose sensitive details publicly; contact the maintainer to request a private reporting channel.

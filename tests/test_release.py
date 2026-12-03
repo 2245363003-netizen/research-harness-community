@@ -27,7 +27,8 @@ class SecurityDisclosureTests(unittest.TestCase):
             "skips attachments, notes and annotations", "integration-status --probe-zotero",
             "does not follow attachment links",
             "TCP", "no HTTP request", "Obsidian", "under the topic", "synced location",
-            "reporting channel must be configured before public release", "setup is pending",
+            "report a vulnerability", "advisories", "out of public issues",
+            "private reporting option is unavailable", "do not disclose sensitive details publicly",
         ]
         for term in terms:
             with self.subTest(term=term):

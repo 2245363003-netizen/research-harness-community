@@ -2,7 +2,7 @@
 
 A local research CLI for organizing literature reviews. Track candidate papers, record which ones you select and verify, and link original-source evidence, counter-evidence and reproducibility notes to a three-level question tree.
 
-[English quickstart](docs/quickstart.en.md) · [中文指南](README.zh-CN.md) · [Zotero](docs/zotero.md) · [Draft release notes](CHANGELOG.md#v120-rc1--community-prerelease-draft)
+[English quickstart](docs/quickstart.en.md) · [中文指南](README.zh-CN.md) · [Zotero](docs/zotero.md) · [Release notes](CHANGELOG.md#v120-rc1--community-prerelease)
 
 ## Try it offline
 
@@ -23,4 +23,4 @@ The Crossref, OpenAlex and Semantic Scholar clients receive bounded public queri
 
 The upstream MIT notice is preserved in [LICENSE](LICENSE). New Community material within the contributors' licensing rights is licensed under MIT. See [NOTICE](NOTICE.md).
 
-GitHub `v1.2.0-rc.1` is a Community prerelease draft. The [release checklist](docs/release.md) records the prior successful hosted CI run, maintainer MIT approval and remaining release gates: current-revision CI, private vulnerability reporting, live providers, isolated Zotero access and Obsidian GUI rendering. See the [contribution guide](CONTRIBUTING.md) and [agent handoff](docs/agent-protocols.md).
+GitHub `v1.2.0-rc.1` is a Community release candidate, not a stable release. The [release checklist](docs/release.md) records validation history and limitations. Crossref DOI/search and OpenAlex search succeeded in bounded public smoke tests on 2026-12-03; Semantic Scholar was rate limited. Isolated Zotero collection access and Obsidian GUI rendering have not been verified; manual workflows remain available. See the [contribution guide](CONTRIBUTING.md) and [agent handoff](docs/agent-protocols.md).

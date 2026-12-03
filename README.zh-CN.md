@@ -2,7 +2,7 @@
 
 用于整理文献综述的本地命令行工具。用三级问题树管理候选、人工筛选、文献身份、原文证据、反证、缺口和复现记录。
 
-[中文快速入门](docs/quickstart.md) · [English README](README.md) · [Zotero 操作](docs/zotero.md) · [发布说明草稿](CHANGELOG.md#v120-rc1--community-prerelease-draft)
+[中文快速入门](docs/quickstart.md) · [English README](README.md) · [Zotero 操作](docs/zotero.md) · [发布说明](CHANGELOG.md#v120-rc1--community-prerelease)
 
 ## 离线试用
 
@@ -23,4 +23,4 @@ Crossref、OpenAlex 和 Semantic Scholar 只在明确同意后接收公开检索
 
 既有上游 MIT 版权和许可声明保留在 [LICENSE](LICENSE) 中。社区版新增内容在贡献者有权授权的范围内采用 MIT 许可证。来源见 [NOTICE](NOTICE.md)。
 
-GitHub `v1.2.0-rc.1` 是社区版预发布草稿。[发布检查清单](docs/release.md)记录了上一版 GitHub CI 全部通过及维护者 MIT 授权；当前修订仍需重新验证 CI、私密漏洞报告配置、实时服务商、隔离 Zotero 集合读取和 Obsidian 界面渲染。另见[贡献指南](CONTRIBUTING.md)和[协作交接协议](docs/agent-protocols.md)。
+GitHub `v1.2.0-rc.1` 是社区版候选版本，并非稳定版。[发布检查清单](docs/release.md)记录验证历史与局限。2026-12-03 的公开元数据小样本实测中 Crossref DOI/检索及 OpenAlex 检索通过，Semantic Scholar 遇到限流。隔离 Zotero 集合读取和 Obsidian 界面渲染尚未验证，仍可使用人工流程。另见[贡献指南](CONTRIBUTING.md)和[协作交接协议](docs/agent-protocols.md)。
